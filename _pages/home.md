@@ -38,7 +38,7 @@ The **Language Computing and Machine Learning Group** (Lanco) is affiliated with
   </a>
 </div>
 
-Based on machine learning technology and deep learning technology, we study **Machine Learning for Language**, including Deep Neural Networks, Learning for Knowledge Graphs, Learning for NLG and Learning for Multi-Modal (especially visual) NLP, and **Natural Language Generation**, including Machine Translation, Summarization, Dialogue, Multi-Modal (especially visual) NLG.
+Our research lies at the intersection of natural language processing and machine learning, aiming to understand and build AI systems that can reason over language, perceive the visual world, and act reliably in complex environments. In **Multimodal NLP**, we study vision-language models, long-form and streaming video understanding, visual reasoning, and multimodal alignment. In **Large Language Models (LLMs)**, we investigate reasoning, reinforcement learning, in-context learning, alignment, and safety. In **AI Agents**, we develop autonomous and coding agents, focusing on long-horizon tasks, agent memory, test-time learning, and verification.
 
 <!-- 
 ## News (in Chinese)
